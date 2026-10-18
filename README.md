@@ -14,11 +14,11 @@ The experiments use:
 
 | File | Description |
 |---|---|
-| `training.py` | Training, validation, and checkpoint saving |
+| `Training.py` | Training, validation, and checkpoint saving |
 | `model.py` | BGDF-Net architecture |
 | `datasets.py` | Dataset discovery and annotation loading |
 | `dataset.json` | Dataset paths and supervision settings |
-| `test.py` | Inference and visualization |
+| `Test.py` | Inference and visualization |
 
 ## Training
 Run the commands from the repository root. Update dataset paths in dataset.json to match your environment.
@@ -28,7 +28,7 @@ Run the commands from the repository root. Update dataset paths in dataset.json 
 Train on FINDS, DeepCrack, and IRT-Crack:
 
 ```bash
-CUDA_VISIBLE_DEVICES=0 python training.py \
+CUDA_VISIBLE_DEVICES=0 python Training.py \
   --dataset_config dataset.json \
   --datasets FINDS deepcrack irt_crack \
   --output_dir runs/binary_train \
@@ -42,7 +42,7 @@ For separate binary training, use one dataset name, such as `--datasets FINDS`, 
 ### Multiclass ACP Fine-Tuning
 
 ```bash
-CUDA_VISIBLE_DEVICES=0 python training.py \
+CUDA_VISIBLE_DEVICES=0 python Training.py \
   --dataset_config dataset.json \
   --datasets ACP \
   --pretrained runs/binary_train/best_unified.pt \
