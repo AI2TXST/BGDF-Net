@@ -96,16 +96,16 @@ The following multiclass results use dense-mask annotations for only 10% of the 
 
 | Class | Instances | Dice ↑ | Precision ↑ | Recall ↑ | BF ↑ |
 |---|---:|---:|---:|---:|---:|
-| **All** | **3719** | **77.19** | **75.75** | **80.42** | **83.47** |
-| Transverse | 979 | 72.75 | 70.17 | 77.19 | 90.95 |
-| Joint | 86 | 69.99 | 69.59 | 73.35 | 77.76 |
-| Sealed transverse | 439 | 87.35 | 87.52 | 88.25 | 75.53 |
-| Longitudinal | 753 | 72.17 | 69.01 | 77.80 | 88.38 |
-| Lane longitudinal | 321 | 72.58 | 71.05 | 76.27 | 87.38 |
-| Sealed longitudinal | 693 | 89.55 | 88.77 | 91.31 | 74.73 |
-| Block | 30 | 66.34 | 69.40 | 65.51 | 78.04 |
-| Alligator | 224 | 62.83 | 66.35 | 61.97 | 74.66 |
-| Pothole | 194 | 80.98 | 79.25 | 80.98 | 82.99 |
+| **All** | **6291** | **77.38** | **75.28** | **81.28** | **83.82** |
+| Transverse | 1749 | 72.40 | 69.70 | 76.77 | 89.37 |
+| Joint | 128 | 70.92 | 68.53 | 75.97 | 76.25 |
+| Sealed transverse | 731 | 87.09 | 86.70 | 88.86 | 77.41 |
+| Longitudinal | 1282 | 73.75 | 70.75 | 78.77 | 89.51 |
+| Lane longitudinal | 521 | 73.18 | 69.36 | 79.45 | 88.47 |
+| Sealed longitudinal | 1149 | 89.67 | 88.54 | 91.74 | 75.90 |
+| Block | 67 | 71.23 | 75.04 | 70.68 | 80.96 |
+| Alligator | 373 | 63.91 | 61.68 | 69.94 | 75.59 |
+| Pothole | 291 | 79.29 | 78.88 | 81.74 | 79.09 |
 
 ### Binary Crack Segmentation
 
