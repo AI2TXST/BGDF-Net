@@ -21,7 +21,7 @@ from datasets import (
 )
 
 import model as model_config
-from model_jcp import UncertaintyFusionUNet
+from model import UncertaintyFusionUNet
 from PIL import Image
 from torch.utils.data import DataLoader, Dataset, WeightedRandomSampler
 from tqdm import tqdm
