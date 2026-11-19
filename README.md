@@ -127,23 +127,6 @@ CUDA_VISIBLE_DEVICES=0 python Test.py \
 
 For intensity-only datasets, use `--modality intensity` and omit `--range`. Use the preprocessing settings associated with the checkpoint.
 
-### DeepCrack (Single-Modality Binary Crack Segmentation)
-
-```bash
-CUDA_VISIBLE_DEVICES=0 python Test.py \
-  --checkpoint ./runs/deepcrack_10/best_unified.pt \
-  --images ./deepcrack/test_img \
-  --boxes ./deepcrack/test_gtbox \
-  --masks ./deepcrack/test_lab \
-  --class_mode binary \
-  --preprocess_mode resize \
-  --target_size 256 \
-  --channel_mode rgb \
-  --threshold 0.5 \
-  --output_dir ./inference/deepcrack_10test \
-  2>&1 | tee ./deepcrack_10test.log
-```
-
 See the manuscript and supplementary PDF for the nine-class ACP, binary benchmark, and cross-pavement results.
 
 ## Custom Datasets
