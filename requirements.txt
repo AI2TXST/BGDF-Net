@@ -1,0 +1,9 @@
+# BGDF-Net core dependencies (training and independent testing)
+# Install a CUDA-compatible PyTorch build separately first if needed:
+# https://pytorch.org/get-started/locally/
+torch>=2.3
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.0
+tqdm>=4.66
+pandas>=2.0
